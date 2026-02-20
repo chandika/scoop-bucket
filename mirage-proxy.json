@@ -1,0 +1,23 @@
+{
+  "version": "0.5.14",
+  "description": "Invisible sensitive data filter for LLM APIs",
+  "homepage": "https://github.com/chandika/mirage-proxy",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/chandika/mirage-proxy/releases/download/v0.5.14/mirage-proxy-v0.5.14-windows-x86_64.exe#/mirage-proxy.exe",
+      "hash": "b5c5ac6ca9511367a0389a2e2524e8cd8d5032af29e1a8de1ecd9fbe7fff0b06"
+    }
+  },
+  "bin": "mirage-proxy.exe",
+  "checkver": {
+    "github": "https://github.com/chandika/mirage-proxy"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/chandika/mirage-proxy/releases/download/v$version/mirage-proxy-v$version-windows-x86_64.exe#/mirage-proxy.exe"
+      }
+    }
+  }
+}
